@@ -48,13 +48,14 @@ footer:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;bac
   </ul>
 
   <h2>The Android app</h2>
-  <p><b>What stays on your phone.</b> The documents you check, your reports, the papers you add to "My papers", downloaded source pages and your settings are all kept in the app's private storage on your phone. The AI-writing and paraphrase checks run on your phone too. Rubiks has no server for the app, no accounts and no copy of anything you check.</p>
+  <p><b>What stays on your phone.</b> The documents you check, your reports, the papers you add to "My papers", downloaded source pages and your settings are all kept in the app's private storage on your phone, and from version 1.1.0 on they are left out of Android's cloud backup. The AI-writing and paraphrase checks run on your phone too. There are no accounts, and Rubiks has no copy of anything you check.</p>
   <p><b>What is sent during a check.</b> To find sources, the app sends short search phrases from your document to these services:</p>
   <ul>
     <li>search engines: Yandex, with DuckDuckGo, Bing and Mojeek as fallbacks if it doesn't answer, plus Brave Search if you add your own Brave API key in Settings;</li>
     <li>Wikipedia and OpenAlex, a public index of research papers.</li>
   </ul>
   <p>It then downloads the pages it found so it can compare them with your document on the phone. These services receive the search phrase and your phone's internet address, as with any web request, and their own privacy policies apply. Quick checks send about 12 searches and deep checks about 30. You can switch the online sources off in a check's advanced settings. The app then compares your document only with your own papers and sends nothing.</p>
+  <p><b>Looking for new versions.</b> Each time you open it, and about once a day, the app reads the list of versions on verifirm.rubiks.website to see if there's a newer one. It sends nothing about you or your documents. Cloudflare, which delivers that website, sees your phone's internet address, as with any web request. You can turn this off in Settings, under "Check for updates automatically". Copies installed from Google Play don't do this, because Google Play updates them.</p>
   <p><b>What you choose to share.</b> When you export a report as a PDF, the app hands it to the Android share menu and you pick where it goes. Your name and school appear on reports only if you enter them in Settings.</p>
   <p><b>Deleting your data.</b> Delete a report or paper in the app at any time. Settings → Storage clears downloaded pages. Uninstalling the app removes everything it stored.</p>
 
