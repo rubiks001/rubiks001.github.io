@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Verifirm</title>
 <meta name="description" content="How Verifirm by Rubiks handles your documents on the website and in the Android app: what stays private, what is sent during a check, and how to delete it.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1A1033;--slate:#5B5470;--purple:#7C3AED;--blue:#0A5CFF;--line:#E6E1F5;--bg:#fff;--sub:#FAF8FF;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--ink:#F3EFFD;--slate:#B8AFD6;--purple:#A78BFA;--blue:#7AA7FF;--line:#30235A;--bg:#140B2B;--sub:#211543}}
@@ -38,39 +35,49 @@ footer:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;bac
 <main>
   <div class="label">Privacy policy</div>
   <h1>Your work stays yours.</h1>
-  <p class="muted">Effective 16 December 2026, updated 26 December 2026. This policy covers the Verifirm app for Android and the Verifirm website, both developed by Rubiks.</p>
+  <p class="muted">Effective 16 December 2026, last updated 27 December 2026. This policy covers the Verifirm website and the Verifirm app for Android, both made by Rubiks in Nigeria.</p>
 
   <h2>The short version</h2>
   <ul>
     <li>We don't sell your data, show ads, or use analytics or tracking tools.</li>
     <li>We never add your documents to a shared database or use them to train AI models.</li>
-    <li>During a check, short search phrases from your document (10 words from each part of about 100 words) are sent to search engines, Wikipedia, Wikisource and research databases to find possible sources. Your full document is never sent to them.</li>
+    <li>On the website, a document is deleted about an hour after its check unless you save it. In the app, the full document never leaves your phone.</li>
+    <li>During a check, short search phrases from your document are sent to the services named below, which are outside Nigeria. Your full document is never sent to them.</li>
   </ul>
 
-  <h2>The Android app</h2>
-  <p><b>What stays on your phone.</b> The documents you check, your reports, the papers you add to "My papers", downloaded source pages and your settings are all kept in the app's private storage on your phone, and from version 1.1.0 on they are left out of Android's cloud backup. The AI-writing and paraphrase checks run on your phone too. There are no accounts, and Rubiks has no copy of anything you check.</p>
-  <p><b>What is sent during a check.</b> To find sources, the app sends short search phrases from your document to these services:</p>
+  <h2>What is sent during a check</h2>
+  <p>To find possible sources, Verifirm takes one phrase of 10 words from each part of about 100 words, so about a tenth of your words are sent. A quick check sends at most 12 phrases, a deep check at most 90 and an extra deep one at most 200. The website and the app send them to these services:</p>
   <ul>
-    <li>search engines: Yandex, with DuckDuckGo, Bing and Mojeek as fallbacks if it doesn't answer, plus Brave Search if you add your own Brave API key in Settings;</li>
-    <li>Wikipedia and Wikisource, a public library of older books and speeches;</li>
-    <li>Europe PMC (with the US National Library of Medicine as its backup) and OpenAlex, public collections of research papers.</li>
+    <li><b>Wikipedia</b> and <b>Wikisource</b>, a library of older books and speeches, both run by the Wikimedia Foundation (United States);</li>
+    <li><b>Europe PMC</b>, a collection of open-access research papers run by EMBL-EBI (United Kingdom). When it can't supply a paper, the paper is fetched from the <b>US National Library of Medicine</b> (United States), which gets the paper's number and no phrase;</li>
+    <li><b>OpenAlex</b>, an index of research papers run by OurResearch (United States).</li>
   </ul>
-  <p>It then downloads the pages it found so it can compare them with your document on the phone. These services receive the search phrase and your phone's internet address, as with any web request, and their own privacy policies apply. The app takes one phrase of 10 words from each part of about 100 words, so about a tenth of your words are sent. A quick check sends at most 12 phrases, a deep check at most 90 and an extra deep one at most 200, each to several of these services. You can switch the online sources off in a check's advanced settings. The app then compares your document only with your own papers and sends nothing.</p>
-  <p><b>Looking for new versions.</b> Each time you open it, and about once a day, the app reads the list of versions on verifirm.rubiks.website to see if there's a newer one. It sends nothing about you or your documents. Cloudflare, which delivers that website, sees your phone's internet address, as with any web request. You can turn this off in Settings, under "Check for updates automatically". Copies installed from Google Play don't do this, because Google Play updates them.</p>
-  <p><b>What you choose to share.</b> When you export a report as a PDF, the app hands it to the Android share menu and you pick where it goes. Your name and school appear on reports only if you enter them in Settings.</p>
-  <p><b>Deleting your data.</b> Delete a report or paper in the app at any time. Settings → Storage clears downloaded pages. Uninstalling the app removes everything it stored.</p>
+  <p><b>Search engines.</b> The website uses no general web search engine. The app uses one, <b>Brave Search</b> (United States), only if you add your own Brave Search key in Settings. The same phrases then go to Brave under your own Brave account, and the app also opens the web pages it finds.</p>
+  <p>All of these services are outside Nigeria, so the phrases leave the country. The services receive the phrase and an internet address, as with any web request: your phone's when you use the app, the server's when you use the website. Their own privacy policies apply. You can switch online sources off in a check's advanced settings. Verifirm then compares your document only with files you gave it, and sends nothing.</p>
 
   <h2>The website</h2>
-  <p><b>Your account.</b> To sign in we store your email address, your name and a hashed password (never the password itself). We use one cookie to keep you signed in, and nothing else.</p>
-  <p><b>Your documents.</b> Your documents, reports, drafts, repository and settings are stored on the Verifirm server in your own private workspace. Other users can't see them, and the admin area shows usage counts only, never document content. AI detection and paraphrase matching run on the Verifirm server, not through outside AI services. Delete reports and repository papers any time.</p>
-  <p><b>Sent during a check.</b> The same kind of short search phrases go to search engines (Yahoo and Yandex; if they don't answer, the other engines of a free metasearch, such as Google, Bing, DuckDuckGo, Brave and Mojeek; or Brave Search if the site has a Brave API key), to Wikipedia, Wikisource, Europe PMC and OpenAlex. Candidate source pages are downloaded to the server for comparison. These services receive the search phrase and the server's internet address, not yours, and their own privacy policies apply.</p>
-  <p><b>Network data.</b> The site is served through Cloudflare, which processes the connection (including your internet address) to deliver and protect it. Rate limits on sign-in use your internet address briefly and keep it in memory only.</p>
+  <p><b>Your documents.</b> The file you upload is deleted as soon as its text has been read. The text and the report are deleted about an hour after the check, so you have time to read it. They are kept longer only if you save them: with "Save report", by saving a draft, or by choosing to keep the document in your repository. What you save stays until you delete it or your account. Reports made before 27 December 2026 were kept automatically and stay until you delete them.</p>
+  <p>What you save is in your own private workspace on a computer run by Rubiks. Other users can't see it, and the admin pages never show document content. The AI-writing and rewording checks run on that computer, not through outside AI services.</p>
+  <p><b>Your account.</b> We store your email address, your name, your settings and a protected form of your password (an Argon2id hash), never the password itself. One cookie keeps you signed in. We use no other cookies.</p>
+  <p><b>Usage records.</b> For each check we record the time, the kind of scan, the number of words, the two scores and how long it took. We also record sign-ups, sign-ins, password resets, PDF downloads and fixes you apply. These records never hold a document's text or title. We use them to run the service, apply its limits and fix faults, and keep them until you delete your account.</p>
+  <p><b>Deleting your account.</b> Open Account, then "Delete account". Your account, reports, saved documents, repository, settings and usage records are deleted from the website straight away. This can't be undone.</p>
+  <p><b>Network data.</b> The website is delivered through Cloudflare (United States), which processes the connection, including your internet address, to deliver and protect it. We use your internet address for limits on sign-ins and visits, and keep it in memory only.</p>
+
+  <h2>The Android app</h2>
+  <p><b>What stays on your phone.</b> Your documents, reports, the papers you add to "My papers", downloaded source pages and settings are kept in the app's private storage on your phone. They are left out of Android's cloud backup. The AI-writing and rewording checks run on your phone too. There are no accounts, and Rubiks has no copy of anything you check.</p>
+  <p><b>Looking for new versions.</b> When you open it, and about once a day, the app reads the list of versions on verifirm.rubiks.website. It sends nothing about you or your documents. Cloudflare sees your phone's internet address, as with any web request. You can turn this off in Settings, under "Check for updates automatically". Copies installed from Google Play don't do this.</p>
+  <p><b>What you choose to share.</b> When you export a PDF, the app hands it to Android's share menu and you pick where it goes. Your name and school appear on reports only if you enter them in Settings.</p>
+  <p><b>Deleting your data.</b> Delete a report or paper in the app at any time. Settings → Storage clears downloaded pages. Uninstalling the app removes everything it stored.</p>
+
+  <h2>Your rights</h2>
+  <p>Under the Nigeria Data Protection Act 2023 you can ask what we hold about you, get a copy, have it corrected or deleted, and object to how we use it. We use your data to give you the service you asked for and to keep it safe. Email us and we will answer.</p>
+  <p>You also have the right to complain to the <b>Nigeria Data Protection Commission</b>, at <a href="https://ndpc.gov.ng/contact/" target="_blank" rel="noopener">ndpc.gov.ng</a> or <a href="mailto:info@ndpc.gov.ng">info@ndpc.gov.ng</a>. You don't have to contact us first.</p>
 
   <h2>Children</h2>
-  <p>Verifirm is made for students, teachers and researchers. It is not directed at children under 13, and we don't knowingly collect information from them.</p>
+  <p>Verifirm is made for students, teachers and researchers. Website accounts are only for people aged 18 or over, and you confirm this when you sign up. If we learn that someone under 18 has an account, we will delete it and everything in it. The app has no accounts.</p>
 
   <h2>Changes and contact</h2>
-  <p>If this policy changes, we will update this page and its date. Questions or requests: email <a href="mailto:olat.duro@gmail.com">olat.duro@gmail.com</a>, or contact Rubiks through <a href="https://rubiks.website" target="_blank" rel="noopener">rubiks.website</a>.</p>
+  <p>If this policy changes, we will update this page and its date. For questions and requests, email <a href="mailto:olat.duro@gmail.com">olat.duro@gmail.com</a>. Verifirm is made by Rubiks, <a href="https://rubiks.website" target="_blank" rel="noopener">rubiks.website</a>.</p>
 </main>
 <footer><div>© 2026 Rubiks · Verifirm. Check the work, credit the source.</div></footer>
 </body>
